@@ -300,6 +300,13 @@ export const employment = [
     stack: ["React", "Next.js", "Node.js", "TypeScript", "SaaS & AI"],
     bullets: [
       "Worked as a Full-Stack Engineer on SaaS platforms, AI-powered applications, and custom web products across multiple industries, including EdTech, business intelligence, and logistics.",
+      "Deliver end-to-end features across EdTech SaaS, real estate, enterprise insurance and AI-powered B2B platforms.",
+      "Design and ship REST APIs and backend services in Node.js and NestJS backed by PostgreSQL, MongoDB and Supabase.",
+      "Build data-intensive React and Next.js interfaces: dashboards, paginated tables, advanced filtering and multi-step workflows.",
+      "Implement authentication and authorization systems using OAuth 2.0, JWT and RBAC.",
+      "Integrate Stripe subscription billing, Socket.IO real-time communication and LLM providers (OpenAI, Gemini, DeepSeek, Grok).",
+      "Contribute to CI/CD pipelines, code reviews, testing, debugging and production deployments.",
+      "Collaborate with QA engineers, designers and product owners in Agile/Scrum teams.",
     ],
   },
   {

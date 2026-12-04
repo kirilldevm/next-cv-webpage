@@ -2,7 +2,7 @@
 
 import { useEffect, useState, type ComponentProps } from "react"
 import Image from "next/image"
-import { MailIcon } from "lucide-react"
+import { FileTextIcon, MailIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { nav, profile } from "@/lib/cv"
@@ -88,7 +88,16 @@ export function SidebarPanel({
           )
         })}
       </nav>
-      <div className="mt-auto flex items-center justify-center gap-2">
+      <div className="mt-auto flex flex-col gap-3">
+        <Button
+          className="w-full rounded-full"
+          nativeButton={false}
+          render={<a href={profile.cvPdf} download />}
+        >
+          <FileTextIcon data-icon="inline-start" />
+          Download CV
+        </Button>
+        <div className="flex items-center justify-center gap-2">
         <Button
           variant="ghost"
           size="icon"
@@ -118,6 +127,7 @@ export function SidebarPanel({
         >
           <LinkedInMark className="size-4" />
         </Button>
+        </div>
       </div>
     </div>
   )

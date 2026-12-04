@@ -16,11 +16,17 @@ export function Experience() {
         <div className="flex flex-col gap-8">
           <p className="text-sm font-medium tracking-wide text-hero">// experience</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight">Employment history</h2>
-          <ol className="flex flex-col gap-10">
-            {employment.map((job) => (
-              <li key={job.id} className="grid gap-2 sm:grid-cols-[auto_1fr] sm:gap-4">
+          <ol className="relative ml-1.5">
+            <span
+              className="absolute top-2 bottom-2 left-[5px] w-px bg-hero/35"
+              aria-hidden
+            />
+            {employment.map((job, index) => (
+              <li key={job.id} className="relative pb-10 pl-8 last:pb-0">
                 <span
-                  className="mt-1.5 size-3 shrink-0 rounded-full bg-hero ring-4 ring-hero/20"
+                  className={`absolute top-1.5 left-0 size-3 rounded-full ring-4 ring-background ${
+                    index === 0 ? "bg-hero" : "bg-muted-foreground/50"
+                  }`}
                   aria-hidden
                 />
                 <div className="flex flex-col gap-3">
