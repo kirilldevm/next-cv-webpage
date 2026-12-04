@@ -49,16 +49,6 @@ export function SidebarPanel({
   return (
     <div className={cn("flex h-full flex-col gap-6 p-5", className)}>
       <a href="#top" onClick={onNavigate} className="flex flex-col items-center gap-3 text-center">
-        <span className="relative size-12 overflow-hidden rounded-xl ring-1 ring-foreground/10">
-          <Image
-            src={profile.logo}
-            alt={`${profile.name} logo`}
-            fill
-            sizes="48px"
-            unoptimized
-            className="object-cover"
-          />
-        </span>
         <span className="relative size-36 overflow-hidden rounded-2xl ring-1 ring-foreground/10">
           <Image
             src={profile.photo}
