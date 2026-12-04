@@ -2,7 +2,7 @@ export const profile = {
   name: "Kirill Makliuk",
   shortName: "Kirill M.",
   title: "Full-Stack Developer",
-  location: "Rivne, Ukraine · Remote",
+  location: "Remote",
   availability: "Available for work",
   email: "kirill.makliuk.dev@gmail.com",
   github: "https://github.com/kirilldevm",
@@ -12,24 +12,24 @@ export const profile = {
   youtubeId: "bMqMBjpwK74",
   cvPdf: "/kirill-makliuk-cv.pdf",
   photo: "/kirill-makliuk.jpg",
-  headline: "What if we know how to ship outstanding SaaS?",
+  headline: "What if I know how to ship outstanding SaaS?",
   subheadline:
-    "Full-stack engineer in Rivne — LLM integrations, AI agents, and TypeScript SaaS with React, Next.js, NestJS, AWS, and Docker.",
+    "Full-stack engineer — LLM integrations, AI agents, and TypeScript SaaS with React, Next.js, NestJS, AWS, and Docker.",
 }
 
 export const summary = `Results-driven Full-Stack Developer specializing in TypeScript, React/Next.js, and NestJS. I own features across frontend, backend, and cloud — real-time UIs, AI-assisted workflows, media/transcription pipelines, partner APIs, and MCP connectivity. GitHub bio: LLM integration and AI agents, plus JavaScript/TypeScript, AWS, Docker, OpenAI, and Anthropic. Recent commercial work includes automated meeting recaps, AI-powered essay feedback, and production REST APIs.`
 
 export const about = {
   title: "About me",
-  lead: "I’m Kirill Makliuk — a full-stack developer from Rivne who likes products that still work after the demo.",
+  lead: "I’m Kirill Makliuk — a full-stack developer who likes products that still work after the demo.",
   paragraphs: [
     "I have about five years building TypeScript SaaS: React and Next.js on the client, Node.js and NestJS on the server, PostgreSQL in the middle, and AWS when files, jobs, or traffic actually need it. Day to day that means dashboards, auth, partner APIs, and the unglamorous glue — billing checks, retries, and recovery when a meeting bot or a transcription job fails.",
     "The thread through my recent work is AI that stays inside the product. On GitHub I describe myself as LLM integration and AI agents; in production that looks like OpenAI, Anthropic Claude, and Google Gemini with structured outputs, fallbacks, and async jobs — meeting recaps on Notero.ai, essay coaching on GoodGoblin, company research on Synthro. I would rather ship a boring fallback than a clever prompt that dies in production.",
-    "I learn by building. I keep a public GitHub with dozens of full-stack experiments — Kafka ecommerce, Supabase consoles, serverless SES, GraphQL, Socket.IO load tests — so the next client problem is rarely the first time I have touched the stack. I work in English (B2) and Ukrainian, remotely from Ukraine, and I am open to full-time or contract product work.",
+    "I learn by building. I keep a public GitHub with dozens of full-stack experiments — Kafka ecommerce, Supabase consoles, serverless SES, GraphQL, Socket.IO load tests — so the next client problem is rarely the first time I have touched the stack. I work in English (B2) and Ukrainian, remotely, and I am open to full-time or contract product work.",
   ],
   facts: [
     { label: "Experience", value: "5 years in IT" },
-    { label: "Based in", value: "Rivne, Ukraine" },
+    { label: "Engagement", value: "Full-time · contract" },
     { label: "Work", value: "Remote · available" },
     { label: "Education", value: "BCompSc, NUWEE college" },
     { label: "English", value: "B2 · Upper-Intermediate" },
@@ -119,13 +119,22 @@ export const skillGroups = [
       "React",
       "Next.js",
       "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
       "Tailwind CSS",
       "shadcn/ui",
       "Radix UI",
+      "Material UI",
+      "Framer Motion",
+      "Three.js",
+      "Vite",
       "TanStack Query",
       "Zustand",
       "Redux Toolkit",
-      "Material UI",
+      "React Hook Form",
+      "Zod",
+      "next-intl",
     ],
   },
   {
@@ -138,11 +147,20 @@ export const skillGroups = [
       "REST",
       "GraphQL",
       "WebSockets",
+      "Socket.IO",
       "BullMQ",
       "Kafka",
       "RabbitMQ",
       "Prisma",
+      "TypeORM",
       "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Elasticsearch",
+      "JWT",
+      "OAuth 2.0",
+      "Passport",
+      "RBAC",
     ],
   },
   {
@@ -151,15 +169,25 @@ export const skillGroups = [
       "OpenAI",
       "Anthropic Claude",
       "Google Gemini",
+      "DeepSeek",
+      "Grok",
+      "MCP",
       "AWS",
+      "S3",
       "Lambda",
+      "EC2",
+      "CloudFront",
       "DynamoDB",
       "Docker",
       "Terraform",
       "GitHub Actions",
+      "CI/CD",
       "Firebase",
       "Supabase",
-      "MCP",
+      "Stripe",
+      "Sentry",
+      "Jest",
+      "Vitest",
     ],
   },
 ]
@@ -170,7 +198,7 @@ export const projects = [
     name: "Notero AI",
     role: "Full-Stack Developer",
     tag: "AI meetings",
-    url: "https://notero.ai",
+    url: "https://notero.ai/en",
     summary:
       "AI meeting platform that captures, transcribes, and summarizes Google Meet, Teams, and Zoom — bots, Chrome extension, partner APIs, and AWS media pipelines.",
     stack: [
@@ -208,6 +236,7 @@ export const projects = [
     name: "GoodGoblin",
     role: "Full-Stack Developer",
     tag: "EdTech AI",
+    url: "https://www.goodgoblin.ai/",
     summary:
       "College-admissions SaaS with Reach/Target/Safety matching, essay coaching, and a unified OpenAI / Claude / Gemini layer with Stripe plans.",
     stack: ["Next.js", "PostgreSQL", "Prisma", "Redis", "OpenAI", "Claude", "Gemini", "Stripe"],
@@ -217,6 +246,7 @@ export const projects = [
     name: "Synthro Search",
     role: "Full-Stack Developer",
     tag: "B2B AI",
+    url: "https://synthrosearch.com/",
     summary:
       "AI research product for PE and corporate buyers: natural-language company discovery, strategic-fit scoring, and deal workflows.",
     stack: ["Next.js", "TypeScript", "NextAuth", "Framer Motion", "PWA"],
@@ -226,6 +256,7 @@ export const projects = [
     name: "Sam Movers 4u",
     role: "Full-Stack Developer",
     tag: "Lead gen",
+    url: "https://sammovers4u.com/",
     summary:
       "Removal-company site with SEO location pages, quote forms, PostgreSQL leads, and AWS Lambda notifications into WhatsApp.",
     stack: ["Next.js 16", "Express", "Prisma", "PostgreSQL", "AWS Lambda", "WhatsApp"],
@@ -274,6 +305,39 @@ export const githubProjects = [
     tag: "Realtime",
     url: "https://github.com/kirilldevm/socketio-performance-load-test",
     summary: "Performance harness for Socket.IO — React UI, Node server, and a Node client that simulates load.",
+  },
+]
+
+export const employment = [
+  {
+    id: "incode",
+    company: "Incode Group",
+    role: "Full-Stack Developer",
+    workMode: "Remote",
+    period: "2023 — Present",
+    duration: "3 yrs",
+    bullets: [
+      "Deliver end-to-end features across EdTech SaaS, real estate, enterprise insurance and AI-powered B2B platforms.",
+      "Design and ship REST APIs and backend services in Node.js and NestJS backed by PostgreSQL, MongoDB and Supabase.",
+      "Build data-intensive React and Next.js interfaces: dashboards, paginated tables, advanced filtering and multi-step workflows.",
+      "Implement authentication and authorization systems using OAuth 2.0, JWT and RBAC.",
+      "Integrate Stripe subscription billing, Socket.IO real-time communication and LLM providers (OpenAI, Gemini, DeepSeek, Grok).",
+      "Contribute to CI/CD pipelines, code reviews, testing, debugging and production deployments.",
+      "Collaborate with QA engineers, designers and product owners in Agile/Scrum teams.",
+    ],
+  },
+  {
+    id: "freelance",
+    company: "Freelance & Contract",
+    role: "Full-Stack Developer",
+    workMode: "Remote",
+    period: "2021 — 2023",
+    duration: "2 yrs",
+    bullets: [
+      "Built responsive React applications and marketing sites for international clients.",
+      "Developed Node.js and Express backends with REST APIs, JWT authentication and third-party integrations.",
+      "Delivered projects end to end — from requirements and architecture through deployment and handover.",
+    ],
   },
 ]
 
@@ -328,8 +392,8 @@ export const experience = [
 export const education = [
   {
     degree: "Bachelor of Computer Science (BCompSc)",
-    school: "Rivne Technical Professional College of NUWEE",
-    detail: "Computer science · Rivne, Ukraine",
+    school: "Technical Professional College of NUWEE",
+    detail: "Computer science",
   },
 ]
 

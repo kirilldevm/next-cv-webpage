@@ -9,7 +9,7 @@ export function Projects() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10">
         <div className="flex flex-col items-center gap-2 text-center">
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-            We&apos;ve got you covered
+            I&apos;ve got you covered
           </h2>
           <p className="max-w-xl text-hero-foreground/80">
             Recent production work across AI meetings, fleet ops, 3D quoting, EdTech, and lead-gen.
@@ -20,18 +20,44 @@ export function Projects() {
             <Card key={project.id} className="rounded-3xl">
               <CardHeader>
                 <Badge variant="secondary">{project.tag}</Badge>
-                <CardTitle className="text-lg">{project.name}</CardTitle>
+                <CardTitle className="text-lg">
+                  {"url" in project && project.url ? (
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="hover:underline"
+                    >
+                      {project.name}
+                    </a>
+                  ) : (
+                    project.name
+                  )}
+                </CardTitle>
                 <CardDescription>{project.role}</CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">{project.summary}</p>
               </CardContent>
-              <CardFooter className="flex-wrap gap-1.5 border-0 bg-transparent">
-                {project.stack.slice(0, 4).map((tech) => (
-                  <Badge key={tech} variant="outline">
-                    {tech}
-                  </Badge>
-                ))}
+              <CardFooter className="flex-wrap items-center justify-between gap-3 border-0 bg-transparent">
+                <div className="flex flex-wrap gap-1.5">
+                  {project.stack.slice(0, 4).map((tech) => (
+                    <Badge key={tech} variant="outline">
+                      {tech}
+                    </Badge>
+                  ))}
+                </div>
+                {"url" in project && project.url ? (
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="rounded-full"
+                    nativeButton={false}
+                    render={<a href={project.url} target="_blank" rel="noreferrer" />}
+                  >
+                    Visit product
+                  </Button>
+                ) : null}
               </CardFooter>
             </Card>
           ))}

@@ -1,5 +1,5 @@
 import type { ComponentProps, ComponentType } from "react"
-import { MailIcon, MapPinIcon, SparklesIcon } from "lucide-react"
+import { MailIcon, SparklesIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { profile } from "@/lib/cv"
@@ -14,8 +14,8 @@ export function Contact() {
           </h2>
           <p className="max-w-lg text-muted-foreground">
             Need a full-stack engineer for TypeScript SaaS — AI workflows, NestJS APIs, or a Next.js
-            client that has to survive production? I am available for full-time or contract work
-            from Rivne, remote.
+            client that has to survive production? I am available for full-time or contract work,
+            remotely.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button
@@ -59,8 +59,7 @@ export function Contact() {
           </div>
         </div>
         <div className="flex flex-col justify-center gap-6 rounded-3xl bg-background p-8 shadow-sm ring-1 ring-foreground/8">
-          <ContactRow icon={SparklesIcon} label="Availability" value={profile.availability} />
-          <ContactRow icon={MapPinIcon} label="Location" value={profile.location} />
+          <ContactRow icon={SparklesIcon} label="Availability" value={`${profile.availability} · Remote`} />
           <ContactRow
             icon={MailIcon}
             label="Email"

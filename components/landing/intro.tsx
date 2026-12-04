@@ -46,7 +46,7 @@ export function Intro() {
                 as this page, in my own voice.
               </p>
               <p className="text-sm text-muted-foreground">
-                {profile.name} · {profile.title} · {profile.location}
+                {profile.name} · {profile.title}
               </p>
             </CardContent>
           </Card>
