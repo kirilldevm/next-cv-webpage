@@ -12,6 +12,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet"
 import { ModeToggle } from "@/components/mode-toggle"
+import { CursorGlow } from "@/components/landing/cursor-glow"
 import { SidebarPanel } from "@/components/landing/sidebar-panel"
 import { profile } from "@/lib/cv"
 
@@ -19,7 +20,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false)
 
   return (
-    <div className="min-h-svh">
+    <div className="relative min-h-svh overflow-x-hidden">
+      <CursorGlow />
       <aside className="fixed inset-y-0 left-0 z-40 hidden w-72 border-r bg-background lg:flex">
         <SidebarPanel className="w-full" />
       </aside>

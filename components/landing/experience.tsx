@@ -41,7 +41,7 @@ export function Experience() {
                       {job.period} · {job.duration}
                     </p>
                   </div>
-                  <ul className="flex flex-col gap-2 text-sm text-muted-foreground">
+                  <ul className="flex flex-col gap-2 text-sm text-foreground/85">
                     {job.bullets.map((bullet) => (
                       <li key={bullet} className="flex gap-2">
                         <span className="text-hero">▸</span>
@@ -75,7 +75,7 @@ export function Experience() {
                   </span>
                 </AccordionTrigger>
                 <AccordionContent>
-                  <ul className="flex flex-col gap-2 text-muted-foreground">
+                  <ul className="flex flex-col gap-2 text-foreground/85">
                     {job.bullets.map((bullet) => (
                       <li key={bullet}>▸ {bullet}</li>
                     ))}
