@@ -70,7 +70,21 @@ export function Experience() {
               <AccordionItem key={job.id} value={job.id}>
                 <AccordionTrigger>
                   <span className="flex flex-col items-start gap-1 pr-4">
-                    <span>{job.title}</span>
+                    <span>
+                      {"url" in job && job.url ? (
+                        <a
+                          href={job.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="hover:underline"
+                          onClick={(event) => event.stopPropagation()}
+                        >
+                          {job.title}
+                        </a>
+                      ) : (
+                        job.title
+                      )}
+                    </span>
                     <span className="text-xs font-normal text-muted-foreground">{job.period}</span>
                   </span>
                 </AccordionTrigger>

@@ -331,6 +331,7 @@ export const experience = [
     id: "notero",
     title: "Full-Stack Developer — Notero.ai",
     period: "AI-powered meeting platform",
+    url: "https://notero.ai/en",
     bullets: [
       "Partner integration API: API-key auth, bot session init, billing checks, transcript endpoints, and a UI for status and failures.",
       "NestJS transcription via Recall and Soniox — speaker-aware splits, concurrent processing, per-participant streams for long recordings.",
@@ -363,13 +364,33 @@ export const experience = [
     ],
   },
   {
-    id: "other",
-    title: "Full-Stack Developer — GoodGoblin, Synthro, Sam Movers",
-    period: "EdTech, M&A research, lead-gen sites",
+    id: "goodgoblin",
+    title: "Full-Stack Developer — GoodGoblin",
+    period: "EdTech AI",
+    url: "https://www.goodgoblin.ai/",
     bullets: [
+      "College-admissions SaaS with Reach/Target/Safety matching and Stripe plans.",
       "Multi-provider LLM essay coaching with structured output validation and Redis caching.",
+    ],
+  },
+  {
+    id: "synthro",
+    title: "Full-Stack Developer — Synthro Search",
+    period: "B2B AI research",
+    url: "https://synthrosearch.com/",
+    bullets: [
+      "Natural-language company discovery, strategic-fit scoring, and deal workflows.",
       "PE target discovery UI, NextAuth, and demo booking with Google Calendar.",
-      "SEO-first Next.js + Express lead platform with Lambda-triggered WhatsApp alerts.",
+    ],
+  },
+  {
+    id: "movers",
+    title: "Full-Stack Developer — Sam Movers 4u",
+    period: "Lead-gen site",
+    url: "https://sammovers4u.com/",
+    bullets: [
+      "SEO location pages, quote forms, and PostgreSQL leads.",
+      "AWS Lambda notifications into WhatsApp after a form submit.",
     ],
   },
 ]
