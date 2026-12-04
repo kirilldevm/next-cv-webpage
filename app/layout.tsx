@@ -17,14 +17,47 @@ const fontMono = Geist_Mono({
   variable: "--font-mono",
 })
 
+const title = `${profile.name} — ${profile.title}`
+
 export const metadata: Metadata = {
-  title: `${profile.name} — ${profile.title}`,
-  description: profile.subheadline,
-  openGraph: {
-    title: `${profile.name} — ${profile.title}`,
-    description: profile.subheadline,
-    type: "website",
+  title: {
+    default: title,
+    template: `%s — ${profile.name}`,
   },
+  description: profile.pageDescription,
+  applicationName: `${profile.name} CV`,
+  authors: [{ name: profile.name, url: profile.linkedin }],
+  creator: profile.name,
+  keywords: [
+    "Kirill Makliuk",
+    "Full-Stack Developer",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "NestJS",
+    "OpenAI",
+    "SaaS",
+    "LLM",
+  ],
+  robots: { index: true, follow: true },
+  alternates: { canonical: "/" },
+  icons: {
+    icon: [{ url: "/logo.png", type: "image/png" }],
+    apple: [{ url: "/apple-icon.png", type: "image/png" }],
+  },
+  openGraph: {
+    title,
+    description: profile.pageDescription,
+    type: "website",
+    locale: "en_US",
+    siteName: `${profile.name} — CV`,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description: profile.pageDescription,
+  },
+  category: "technology",
 }
 
 export default function RootLayout({
@@ -39,6 +72,22 @@ export default function RootLayout({
       className={cn("scroll-smooth antialiased", fontMono.variable, "font-sans", sans.variable)}
     >
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: profile.name,
+              jobTitle: profile.title,
+              email: profile.email,
+              url: profile.linkedin,
+              image: profile.photo,
+              sameAs: [profile.github, profile.linkedin],
+              description: profile.pageDescription,
+            }),
+          }}
+        />
         <ThemeProvider defaultTheme="light">{children}</ThemeProvider>
       </body>
     </html>

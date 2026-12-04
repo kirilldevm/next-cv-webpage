@@ -27,7 +27,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
         <ModeToggle className="bg-background/80 shadow-sm ring-1 ring-foreground/10 backdrop-blur" />
       </div>
       <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur lg:hidden">
-        <a href="#top" className="font-heading text-sm font-semibold">
+        <a href="#top" className="flex items-center gap-2 font-heading text-sm font-semibold">
+          <img src={profile.logo} alt="" className="size-7 rounded-md" />
           {profile.name}
         </a>
         <div className="flex items-center gap-1">

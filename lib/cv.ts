@@ -12,9 +12,12 @@ export const profile = {
   youtubeId: "bMqMBjpwK74",
   cvPdf: "/kirill-makliuk-cv.pdf",
   photo: "/kirill-makliuk.jpg",
+  logo: "/logo.png",
   headline: "Full-Stack Developer — TypeScript SaaS, LLM integrations, and production APIs.",
   subheadline:
     "Five years of commercial work: React and Next.js on the client, NestJS on the server, OpenAI / Claude / Gemini in the product, AWS when jobs and files need it.",
+  pageDescription:
+    "Kirill Makliuk is a remote full-stack developer with five years of commercial TypeScript work. He builds React and Next.js interfaces, NestJS APIs, and production LLM features with OpenAI, Claude, and Gemini — including meeting recaps, EdTech coaching, and B2B research SaaS.",
 }
 
 export const summary = `Results-driven Full-Stack Developer specializing in TypeScript, React/Next.js, and NestJS. I own features across frontend, backend, and cloud — real-time UIs, AI-assisted workflows, media/transcription pipelines, partner APIs, and MCP connectivity. GitHub bio: LLM integration and AI agents, plus JavaScript/TypeScript, AWS, Docker, OpenAI, and Anthropic. Recent commercial work includes automated meeting recaps, AI-powered essay feedback, and production REST APIs.`
