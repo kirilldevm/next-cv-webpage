@@ -7,6 +7,8 @@ export const profile = {
   email: "kirill.makliuk.dev@gmail.com",
   github: "https://github.com/kirilldevm",
   githubLabel: "github.com/kirilldevm",
+  linkedin: "https://www.linkedin.com/in/kirill-makliuk-47b168315",
+  linkedinLabel: "linkedin.com/in/kirill-makliuk-47b168315",
   youtubeId: "bMqMBjpwK74",
   cvPdf: "/kirill-makliuk-cv.pdf",
   photo: "/kirill.jpg",

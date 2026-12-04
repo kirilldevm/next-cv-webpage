@@ -65,6 +65,12 @@ export function SiteHeader() {
               >
                 Download CV
               </Button>
+              <a href={profile.github} target="_blank" rel="noreferrer" className="py-2 text-sm">
+                GitHub
+              </a>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" className="py-2 text-sm">
+                LinkedIn
+              </a>
             </nav>
           </SheetContent>
         </Sheet>

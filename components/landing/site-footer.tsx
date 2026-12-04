@@ -36,6 +36,14 @@ export function SiteFooter() {
             >
               GitHub
             </a>
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="text-hero-foreground/70 hover:text-hero-foreground"
+            >
+              LinkedIn
+            </a>
             <a href={profile.cvPdf} download className="text-hero-foreground/70 hover:text-hero-foreground">
               PDF CV
             </a>
