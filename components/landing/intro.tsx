@@ -7,6 +7,7 @@ export function Intro() {
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex flex-col gap-5">
+            <p className="text-sm font-medium tracking-wide text-hero">// about</p>
             <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
               {about.title}
             </h2>

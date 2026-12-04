@@ -5,14 +5,15 @@ import { githubProjects, profile, projects } from "@/lib/cv"
 
 export function Projects() {
   return (
-    <section id="projects" className="mt-16 scroll-mt-20 bg-hero px-4 py-16 text-hero-foreground sm:mt-24 sm:px-6 sm:py-24">
+    <section id="projects" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-10">
-        <div className="flex flex-col items-center gap-2 text-center">
+        <div className="flex flex-col gap-2">
+          <p className="text-sm font-medium tracking-wide text-hero">// projects</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-            I&apos;ve got you covered
+            Work &amp; projects
           </h2>
-          <p className="max-w-xl text-hero-foreground/80">
-            Recent production work across AI meetings, fleet ops, 3D quoting, EdTech, and lead-gen.
+          <p className="max-w-xl text-muted-foreground">
+            Production SaaS — meetings AI, fleet ops, 3D quoting, EdTech, and lead-gen. Stack on each card is what I actually used.
           </p>
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -41,7 +42,7 @@ export function Projects() {
               </CardContent>
               <CardFooter className="flex-wrap items-center justify-between gap-3 border-0 bg-transparent">
                 <div className="flex flex-wrap gap-1.5">
-                  {project.stack.slice(0, 4).map((tech) => (
+                  {project.stack.map((tech) => (
                     <Badge key={tech} variant="outline">
                       {tech}
                     </Badge>
@@ -65,8 +66,8 @@ export function Projects() {
         <div id="github" className="flex flex-col gap-6">
           <div className="flex flex-col items-center gap-2 text-center">
             <h3 className="font-heading text-2xl font-semibold tracking-tight">Open source on GitHub</h3>
-            <p className="max-w-xl text-sm text-hero-foreground/80">
-              48 public repos — AI agents, AWS serverless, Kafka, GraphQL, and realtime apps.
+            <p className="max-w-xl text-sm text-muted-foreground">
+              Public experiments — Claude agents, AWS serverless, Kafka, GraphQL, and realtime apps.
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

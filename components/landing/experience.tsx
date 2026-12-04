@@ -14,6 +14,7 @@ export function Experience() {
     <section id="experience" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
         <div className="flex flex-col gap-8">
+          <p className="text-sm font-medium tracking-wide text-hero">// experience</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight">Employment history</h2>
           <ol className="flex flex-col gap-10">
             {employment.map((job) => (
@@ -81,6 +82,7 @@ export function Experience() {
           </div>
           <div className="flex flex-col gap-8">
             <div id="skills" className="flex scroll-mt-20 flex-col gap-4">
+              <p className="text-sm font-medium tracking-wide text-hero">// skills</p>
               <h2 className="font-heading text-3xl font-semibold tracking-tight">Skills</h2>
               {skillGroups.map((group) => (
                 <div key={group.title} className="flex flex-col gap-2">

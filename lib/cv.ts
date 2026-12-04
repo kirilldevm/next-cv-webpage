@@ -12,9 +12,9 @@ export const profile = {
   youtubeId: "bMqMBjpwK74",
   cvPdf: "/kirill-makliuk-cv.pdf",
   photo: "/kirill-makliuk.jpg",
-  headline: "What if I know how to ship outstanding SaaS?",
+  headline: "Full-Stack Developer — TypeScript SaaS, LLM integrations, and production APIs.",
   subheadline:
-    "Full-stack engineer — LLM integrations, AI agents, and TypeScript SaaS with React, Next.js, NestJS, AWS, and Docker.",
+    "Five years of commercial work: React and Next.js on the client, NestJS on the server, OpenAI / Claude / Gemini in the product, AWS when jobs and files need it.",
 }
 
 export const summary = `Results-driven Full-Stack Developer specializing in TypeScript, React/Next.js, and NestJS. I own features across frontend, backend, and cloud — real-time UIs, AI-assisted workflows, media/transcription pipelines, partner APIs, and MCP connectivity. GitHub bio: LLM integration and AI agents, plus JavaScript/TypeScript, AWS, Docker, OpenAI, and Anthropic. Recent commercial work includes automated meeting recaps, AI-powered essay feedback, and production REST APIs.`
@@ -36,81 +36,6 @@ export const about = {
     { label: "Focus", value: "AI-native TypeScript SaaS" },
   ],
 }
-
-export const process = [
-  {
-    step: "01",
-    title: "Map the product",
-    description:
-      "I start from the real workflow — users, constraints, and the data that has to survive a deploy — before writing UI or APIs.",
-  },
-  {
-    step: "02",
-    title: "Build the stack",
-    description:
-      "React and Next.js on the client, NestJS and PostgreSQL on the server, with auth, billing, and integrations wired end to end.",
-  },
-  {
-    step: "03",
-    title: "Ship it reliably",
-    description:
-      "CI/CD, Docker, AWS, monitoring, and tests around the paths that actually break under load — not only the happy demo.",
-  },
-]
-
-export const strengths = [
-  {
-    title: "AI-native, not bolted on",
-    description:
-      "Unified OpenAI, Claude, and Gemini layers with structured output validation, retries, and fallbacks. Meeting recaps, essay coaching, and research scoring that stay in the product, not in a one-off prompt.",
-    cta: "See AI work",
-    href: "#projects",
-    align: "left" as const,
-  },
-  {
-    title: "SaaS platforms end to end",
-    description:
-      "Multi-tenant apps, RBAC, Stripe, real-time sockets, and partner APIs. From Chrome extensions and landing pages to transcription pipelines and billing gates.",
-    cta: "View projects",
-    href: "#projects",
-    align: "right" as const,
-  },
-  {
-    title: "Cloud that holds up",
-    description:
-      "AWS S3, Lambda, EC2, CloudFront, Terraform, and GitHub Actions. Media ingestion, background jobs, and notifications designed so a deploy does not drop in-flight work.",
-    cta: "Get in touch",
-    href: "#contact",
-    align: "left" as const,
-  },
-]
-
-export const extraFeatures = [
-  {
-    title: "TypeScript first",
-    description: "Shared types across React, Next.js, and NestJS so UI and API contracts stay honest.",
-  },
-  {
-    title: "Realtime systems",
-    description: "Socket.IO, WebSockets, and live maps for fleets, meetings, and operational dashboards.",
-  },
-  {
-    title: "Payments & auth",
-    description: "Stripe, JWT, OAuth 2.0, Passport, Supabase Auth, RBAC, and row-level security.",
-  },
-  {
-    title: "Data layer",
-    description: "PostgreSQL, Prisma, TypeORM, Redis, Elasticsearch, and caching for expensive AI calls.",
-  },
-  {
-    title: "SEO & marketing sites",
-    description: "SSR/SSG, next-intl, structured data, and location pages that actually rank and convert.",
-  },
-  {
-    title: "Quality gates",
-    description: "Vitest, Jest, Testing Library, Sentry, and GitHub Actions on the paths that matter.",
-  },
-]
 
 export const skillGroups = [
   {
@@ -204,13 +129,18 @@ export const projects = [
     stack: [
       "Next.js",
       "NestJS",
+      "OpenAI",
+      "Anthropic Claude",
       "Prisma",
       "PostgreSQL",
       "Redis",
       "BullMQ",
-      "OpenAI",
-      "AWS",
+      "AWS S3",
+      "Lambda",
+      "CloudFront",
+      "Terraform",
       "Socket.IO",
+      "MCP",
     ],
   },
   {
@@ -220,7 +150,20 @@ export const projects = [
     tag: "Fleet SaaS",
     summary:
       "Fleet management and telematics for logistics: live GPS, telemetry dashboards, trip playback, alerts, and Elasticsearch search over operational data.",
-    stack: ["Next.js", "NestJS", "PostgreSQL", "Socket.IO", "Mapbox", "AWS", "Elasticsearch"],
+    stack: [
+      "Next.js",
+      "NestJS",
+      "PostgreSQL",
+      "Elasticsearch",
+      "Socket.IO",
+      "Mapbox",
+      "Google Maps",
+      "Passport",
+      "OAuth 2.0",
+      "JWT",
+      "AWS EC2",
+      "RDS",
+    ],
   },
   {
     id: "metric",
@@ -229,7 +172,17 @@ export const projects = [
     tag: "3D production",
     summary:
       "Tile quoting platform with a Room Builder, Three.js visualizer, cut/mitre geometry, and DXF/PDF/XLSX export for manufacturing.",
-    stack: ["React 19", "Vite", "shadcn/ui", "Three.js", "Supabase", "Vitest"],
+    stack: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Three.js",
+      "React Three Fiber",
+      "shadcn/ui",
+      "Supabase",
+      "Vitest",
+      "DXF",
+    ],
   },
   {
     id: "goodgoblin",
@@ -239,7 +192,17 @@ export const projects = [
     url: "https://www.goodgoblin.ai/",
     summary:
       "College-admissions SaaS with Reach/Target/Safety matching, essay coaching, and a unified OpenAI / Claude / Gemini layer with Stripe plans.",
-    stack: ["Next.js", "PostgreSQL", "Prisma", "Redis", "OpenAI", "Claude", "Gemini", "Stripe"],
+    stack: [
+      "Next.js",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "OpenAI",
+      "Anthropic Claude",
+      "Google Gemini",
+      "Stripe",
+      "structured outputs",
+    ],
   },
   {
     id: "synthro",
@@ -249,7 +212,16 @@ export const projects = [
     url: "https://synthrosearch.com/",
     summary:
       "AI research product for PE and corporate buyers: natural-language company discovery, strategic-fit scoring, and deal workflows.",
-    stack: ["Next.js", "TypeScript", "NextAuth", "Framer Motion", "PWA"],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "OpenAI",
+      "Google Gemini",
+      "NextAuth",
+      "Framer Motion",
+      "PWA",
+      "Google Calendar",
+    ],
   },
   {
     id: "movers",
@@ -259,7 +231,16 @@ export const projects = [
     url: "https://sammovers4u.com/",
     summary:
       "Removal-company site with SEO location pages, quote forms, PostgreSQL leads, and AWS Lambda notifications into WhatsApp.",
-    stack: ["Next.js 16", "Express", "Prisma", "PostgreSQL", "AWS Lambda", "WhatsApp"],
+    stack: [
+      "Next.js",
+      "Express",
+      "Prisma",
+      "PostgreSQL",
+      "AWS Lambda",
+      "WhatsApp",
+      "SSR/SSG",
+      "SEO",
+    ],
   },
 ]
 
@@ -398,7 +379,6 @@ export const languages = [
 
 export const nav = [
   { href: "#about", label: "About" },
-  { href: "#how", label: "How I work" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
