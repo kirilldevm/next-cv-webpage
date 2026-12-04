@@ -43,7 +43,7 @@ export function Strengths() {
         <div className="grid items-center gap-8 rounded-[2rem] bg-muted/60 p-8 lg:grid-cols-2 lg:p-12">
           <div className="flex flex-col gap-4">
             <h3 className="font-heading text-3xl font-semibold tracking-tight">
-              Designed with care about your product
+              Designed with care about your project
             </h3>
             <p className="text-muted-foreground">
               From meeting bots and fleet maps to 3D quoting and college-admissions AI — I take

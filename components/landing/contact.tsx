@@ -11,7 +11,7 @@ export function Contact() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2">
         <div className="flex flex-col items-start gap-5">
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-            Designed with care about your career
+            Designed with care about your project
           </h2>
           <p className="max-w-xl text-muted-foreground">{summary}</p>
           <div className="flex flex-wrap gap-3">
