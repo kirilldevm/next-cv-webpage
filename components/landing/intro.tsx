@@ -23,7 +23,7 @@ export function Intro() {
   return (
     <section id="about" className="scroll-mt-20 px-4 py-10 sm:px-6 sm:py-14">
       <div id="top" className="mx-auto flex max-w-6xl flex-col gap-10">
-        <div className="flex max-w-4xl flex-col gap-5">
+        <div className="flex w-full flex-col gap-5">
           <p className="text-xs font-medium tracking-wide text-hero">{about.kicker}</p>
           <h1 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
             {about.title}
