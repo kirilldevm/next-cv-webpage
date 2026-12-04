@@ -1,4 +1,3 @@
-import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { about, profile } from "@/lib/cv"
 
@@ -8,9 +7,6 @@ export function Intro() {
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex flex-col gap-5">
-            <Badge variant="secondary" className="w-fit">
-              About
-            </Badge>
             <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
               {about.title}
             </h2>

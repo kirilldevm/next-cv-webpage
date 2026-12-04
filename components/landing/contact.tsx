@@ -1,18 +1,22 @@
-import type { ComponentProps } from "react"
-import { MailIcon } from "lucide-react"
+import type { ComponentProps, ComponentType } from "react"
+import { MailIcon, MapPinIcon, SparklesIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
-import { profile, summary } from "@/lib/cv"
+import { profile } from "@/lib/cv"
 
 export function Contact() {
   return (
     <section id="contact" className="px-4 py-16 sm:px-6 sm:pb-24">
-      <div className="mx-auto max-w-3xl">
-        <div className="flex flex-col items-start gap-5">
+      <div className="mx-auto grid max-w-6xl items-stretch gap-8 rounded-[2rem] bg-muted/70 p-8 sm:p-12 lg:grid-cols-[1.15fr_0.85fr] lg:p-16">
+        <div className="flex flex-col justify-center gap-6">
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-            Designed with care about your product
+            Let’s talk about your product
           </h2>
-          <p className="max-w-xl text-muted-foreground">{summary}</p>
+          <p className="max-w-lg text-muted-foreground">
+            Need a full-stack engineer for TypeScript SaaS — AI workflows, NestJS APIs, or a Next.js
+            client that has to survive production? I am available for full-time or contract work
+            from Rivne, remote.
+          </p>
           <div className="flex flex-wrap gap-3">
             <Button
               size="lg"
@@ -53,10 +57,63 @@ export function Contact() {
               Download CV
             </Button>
           </div>
-          <p className="text-sm text-muted-foreground">{profile.email}</p>
+        </div>
+        <div className="flex flex-col justify-center gap-6 rounded-3xl bg-background p-8 shadow-sm ring-1 ring-foreground/8">
+          <ContactRow icon={SparklesIcon} label="Availability" value={profile.availability} />
+          <ContactRow icon={MapPinIcon} label="Location" value={profile.location} />
+          <ContactRow
+            icon={MailIcon}
+            label="Email"
+            value={profile.email}
+            href={`mailto:${profile.email}`}
+          />
+          <ContactRow
+            icon={GitHubMark}
+            label="GitHub"
+            value={profile.githubLabel}
+            href={profile.github}
+          />
+          <ContactRow
+            icon={LinkedInMark}
+            label="LinkedIn"
+            value="kirill-makliuk"
+            href={profile.linkedin}
+          />
         </div>
       </div>
     </section>
+  )
+}
+
+function ContactRow({
+  icon: Icon,
+  label,
+  value,
+  href,
+}: {
+  icon: ComponentType<ComponentProps<"svg">>
+  label: string
+  value: string
+  href?: string
+}) {
+  const content = href ? (
+    <a href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" className="hover:underline">
+      {value}
+    </a>
+  ) : (
+    value
+  )
+
+  return (
+    <div className="flex items-start gap-3">
+      <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-xl bg-hero/10 text-hero">
+        <Icon className="size-4" />
+      </span>
+      <div className="min-w-0">
+        <p className="text-xs text-muted-foreground">{label}</p>
+        <p className="font-medium break-all">{content}</p>
+      </div>
+    </div>
   )
 }
 

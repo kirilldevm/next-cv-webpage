@@ -33,7 +33,7 @@ export const about = {
     { label: "Work", value: "Remote · available" },
     { label: "Education", value: "BCompSc, NUWEE college" },
     { label: "English", value: "B2 · Upper-Intermediate" },
-    { label: "GitHub", value: "48 public repos" },
+    { label: "Focus", value: "AI-native TypeScript SaaS" },
   ],
 }
 
