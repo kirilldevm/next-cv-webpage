@@ -31,7 +31,7 @@ export const about = {
     { label: "Experience", value: "5 years in IT" },
     { label: "Engagement", value: "Full-time · contract" },
     { label: "Work", value: "Remote · available" },
-    { label: "Education", value: "BCompSc, NUWEE college" },
+    { label: "Education", value: "BCompSc · Computer Science" },
     { label: "English", value: "B2 · Upper-Intermediate" },
     { label: "Focus", value: "AI-native TypeScript SaaS" },
   ],
@@ -373,10 +373,26 @@ export const experience = [
 
 export const education = [
   {
-    degree: "Bachelor of Computer Science (BCompSc)",
-    school: "Technical Professional College of NUWEE",
-    detail: "Computer science",
+    id: "nuwee",
+    school: "National University of Water and Environmental Engineering",
+    degree: "Bachelor's degree",
+    field: "Computer Science",
+    period: "2022 — 2026",
+    detail: "Bachelor of Computer Science (BCompSc). Technical Professional College of NUWEE.",
   },
+  {
+    id: "itstep",
+    school: "IT STEP Computer Academy",
+    degree: "IT STEP Computer Academy",
+    field: "",
+    period: "2019 — 2021",
+  },
+]
+
+export const courses = [
+  "Building Generative AI Apps to Talk to Your Data",
+  "AWS Essential Training for Developers",
+  "Rust AWS Lambda",
 ]
 
 export const languages = [
@@ -387,8 +403,8 @@ export const languages = [
 export const nav = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
-  { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
+  { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
 ]
