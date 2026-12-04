@@ -42,6 +42,15 @@ export function Experience() {
                       </li>
                     ))}
                   </ul>
+                  {job.stack ? (
+                    <div className="flex flex-wrap gap-1.5">
+                      {job.stack.map((tech) => (
+                        <Badge key={tech} variant="secondary">
+                          {tech}
+                        </Badge>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               </li>
             ))}
