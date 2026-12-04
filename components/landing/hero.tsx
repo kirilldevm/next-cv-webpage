@@ -59,9 +59,10 @@ export function Hero() {
             <Image
               src={profile.photo}
               alt={`${profile.name}, ${profile.title}`}
-              width={640}
-              height={800}
+              width={768}
+              height={1024}
               priority
+              unoptimized
               className="aspect-[4/5] w-full object-cover object-top"
             />
           </div>

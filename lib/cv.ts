@@ -11,7 +11,7 @@ export const profile = {
   linkedinLabel: "linkedin.com/in/kirill-makliuk-47b168315",
   youtubeId: "bMqMBjpwK74",
   cvPdf: "/kirill-makliuk-cv.pdf",
-  photo: "/kirill.jpg",
+  photo: "/kirill-makliuk.jpg",
   headline: "What if we know how to ship outstanding SaaS?",
   subheadline:
     "Full-stack engineer in Rivne — LLM integrations, AI agents, and TypeScript SaaS with React, Next.js, NestJS, AWS, and Docker.",
