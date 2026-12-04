@@ -11,9 +11,9 @@ import { employment, experience } from "@/lib/cv"
 
 export function Experience() {
   return (
-    <section id="experience" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
-      <div className="mx-auto flex max-w-6xl flex-col gap-12">
-        <div className="flex flex-col gap-8">
+    <section id="experience" className="scroll-mt-20 px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto flex max-w-6xl flex-col gap-8">
+        <div className="flex flex-col gap-5">
           <p className="text-sm font-medium tracking-wide text-hero">// experience</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight">Employment history</h2>
           <ol className="relative ml-1.5">

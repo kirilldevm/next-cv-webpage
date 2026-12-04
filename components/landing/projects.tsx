@@ -5,8 +5,8 @@ import { githubProjects, profile, projects } from "@/lib/cv"
 
 export function Projects() {
   return (
-    <section id="projects" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
-      <div className="mx-auto flex max-w-6xl flex-col gap-10">
+    <section id="projects" className="scroll-mt-20 px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto flex max-w-6xl flex-col gap-6">
         <div className="flex flex-col gap-2">
           <p className="text-sm font-medium tracking-wide text-hero">// projects</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">

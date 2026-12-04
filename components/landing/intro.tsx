@@ -3,8 +3,8 @@ import { about, profile } from "@/lib/cv"
 
 export function Intro() {
   return (
-    <section id="about" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
-      <div className="mx-auto flex max-w-6xl flex-col gap-12">
+    <section id="about" className="scroll-mt-20 px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto flex max-w-6xl flex-col gap-8">
         <div className="flex flex-col gap-8">
           <div className="flex max-w-3xl flex-col gap-5">
             <p className="text-sm font-medium tracking-wide text-hero">// about</p>

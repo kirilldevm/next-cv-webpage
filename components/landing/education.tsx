@@ -3,15 +3,15 @@ import { courses, education, languages } from "@/lib/cv"
 
 export function Education() {
   return (
-    <section id="education" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
-      <div className="mx-auto flex max-w-6xl flex-col gap-10">
+    <section id="education" className="scroll-mt-20 px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto flex max-w-6xl flex-col gap-6">
         <div className="flex flex-col gap-2">
           <p className="text-sm font-medium tracking-wide text-hero">// education</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
             Education
           </h2>
         </div>
-        <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
+        <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
           <ol className="relative ml-1.5">
             <span
               className="absolute top-2 bottom-2 left-[5px] w-px bg-hero/35"
