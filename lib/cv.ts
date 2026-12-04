@@ -151,7 +151,7 @@ export const projects = [
     name: "TrackMate",
     role: "Full-Stack Developer",
     tag: "Fleet SaaS",
-    url: "https://trackmate.pro.ampletech.io/",
+    url: "https://www.trackmategps.com/shop/",
     summary:
       "Fleet management and telematics for logistics: live GPS, telemetry dashboards, trip playback, alerts, and Elasticsearch search over operational data.",
     stack: [
@@ -347,7 +347,7 @@ export const experience = [
     id: "trackmate",
     title: "Full-Stack Developer — TrackMate",
     period: "SaaS · fleet & telematics",
-    url: "https://trackmate.pro.ampletech.io/",
+    url: "https://www.trackmategps.com/shop/",
     bullets: [
       "Live GPS and route visualization with Google Maps and Mapbox.",
       "Telemetry dashboards, trip playback, and operational reporting.",
