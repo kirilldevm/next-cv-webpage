@@ -1,21 +1,25 @@
-# Next.js template
+# Kirill Makliuk — CV
 
-This is a Next.js template with shadcn/ui.
+Personal CV site for Kirill Makliuk, a full-stack developer focused on TypeScript SaaS and AI workflows.
 
-## Adding components
+## Stack
 
-To add components to your app, run the following command:
+- Next.js (App Router)
+- Tailwind CSS
+- shadcn/ui
+
+## Run locally
 
 ```bash
-npx shadcn@latest add button
+npm install
+npm run dev
 ```
 
-This will place the ui components in the `components` directory.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Using components
+## Content
 
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+- Copy and experience: `lib/cv.ts`
+- Photo: `public/kirill.jpg`
+- PDF: `public/kirill-makliuk-cv.pdf`
+- Intro video: YouTube `bMqMBjpwK74`
