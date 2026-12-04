@@ -1,8 +1,7 @@
-import Image from "next/image"
 import { BotIcon, CloudIcon, LayersIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
-import { profile, strengths } from "@/lib/cv"
+import { strengths } from "@/lib/cv"
 
 const visuals = [BotIcon, LayersIcon, CloudIcon]
 
@@ -51,16 +50,8 @@ export function Strengths() {
               jobs, and recovery.
             </p>
           </div>
-          <div className="relative mx-auto w-full max-w-xs">
-            <div className="overflow-hidden rounded-3xl bg-card shadow-lg ring-1 ring-foreground/10">
-              <Image
-                src={profile.photo}
-                alt=""
-                width={480}
-                height={480}
-                className="aspect-square w-full object-cover object-top"
-              />
-            </div>
+          <div className="mx-auto flex size-56 items-center justify-center rounded-full bg-hero/10 sm:size-64">
+            <LayersIcon className="size-24 text-hero" />
           </div>
         </div>
       </div>

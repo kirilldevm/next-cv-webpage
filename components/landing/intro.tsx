@@ -1,5 +1,3 @@
-import Image from "next/image"
-
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { about, profile } from "@/lib/cv"
@@ -23,33 +21,25 @@ export function Intro() {
               </p>
             ))}
           </div>
-          <div className="flex flex-col gap-6">
-            <div className="overflow-hidden rounded-[2rem] bg-muted shadow-xl ring-1 ring-foreground/10">
-              <Image
-                src={profile.photo}
-                alt={profile.name}
-                width={640}
-                height={800}
-                className="aspect-[4/5] w-full object-cover object-top"
-              />
-            </div>
-            <div className="grid grid-cols-2 gap-3">
-              {about.facts.map((fact) => (
-                <Card key={fact.label} size="sm" className="rounded-2xl">
-                  <CardHeader>
-                    <CardTitle className="text-muted-foreground text-xs font-normal">
-                      {fact.label}
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="font-medium">{fact.value}</p>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
+          <div className="grid grid-cols-2 gap-3">
+            {about.facts.map((fact) => (
+              <Card key={fact.label} size="sm" className="rounded-2xl">
+                <CardHeader>
+                  <CardTitle className="text-muted-foreground text-xs font-normal">
+                    {fact.label}
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="font-medium">{fact.value}</p>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
-        <div className="grid items-stretch gap-6 lg:grid-cols-[0.7fr_1.3fr]">
+        <div
+          id="intro"
+          className="grid scroll-mt-8 items-stretch gap-6 lg:grid-cols-[0.7fr_1.3fr]"
+        >
           <Card className="rounded-3xl shadow-sm">
             <CardHeader>
               <CardTitle>Video introduction</CardTitle>

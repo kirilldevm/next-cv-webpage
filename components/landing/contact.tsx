@@ -1,5 +1,4 @@
 import type { ComponentProps } from "react"
-import Image from "next/image"
 import { MailIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
@@ -8,7 +7,7 @@ import { profile, summary } from "@/lib/cv"
 export function Contact() {
   return (
     <section id="contact" className="px-4 py-16 sm:px-6 sm:pb-24">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2">
+      <div className="mx-auto max-w-3xl">
         <div className="flex flex-col items-start gap-5">
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
             Designed with care about your product
@@ -55,17 +54,6 @@ export function Contact() {
             </Button>
           </div>
           <p className="text-sm text-muted-foreground">{profile.email}</p>
-        </div>
-        <div className="relative mx-auto w-full max-w-sm">
-          <div className="overflow-hidden rounded-[2rem] bg-muted shadow-xl ring-1 ring-foreground/10">
-            <Image
-              src={profile.photo}
-              alt={profile.name}
-              width={640}
-              height={800}
-              className="aspect-[4/5] w-full object-cover object-top"
-            />
-          </div>
         </div>
       </div>
     </section>

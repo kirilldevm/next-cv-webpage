@@ -41,7 +41,7 @@ export function Hero() {
               variant="secondary"
               className="rounded-full px-6"
               nativeButton={false}
-              render={<a href="#about" />}
+              render={<a href="#intro" />}
             >
               Watch intro
             </Button>
