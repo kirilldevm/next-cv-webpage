@@ -392,17 +392,6 @@ export const education = [
   },
 ]
 
-export const courses = [
-  "Building Generative AI Apps to Talk to Your Data",
-  "AWS Essential Training for Developers",
-  "Rust AWS Lambda",
-]
-
-export const languages = [
-  { name: "English", level: "B2 · Upper-Intermediate" },
-  { name: "Ukrainian", level: "Native" },
-]
-
 export const nav = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
