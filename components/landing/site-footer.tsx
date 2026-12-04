@@ -11,7 +11,7 @@ export function SiteFooter() {
               <span className="flex size-8 items-center justify-center rounded-lg bg-hero-foreground/15 text-sm font-semibold">
                 KM
               </span>
-              <span className="font-heading font-semibold">{profile.shortName}</span>
+              <span className="font-heading font-semibold">{profile.name}</span>
             </div>
             <p className="text-sm text-hero-foreground/70">{profile.title}</p>
           </div>

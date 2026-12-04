@@ -21,7 +21,7 @@ export function SiteHeader() {
             KM
           </span>
           <span className="font-heading text-sm font-semibold tracking-tight">
-            {profile.shortName}
+            {profile.name}
           </span>
         </a>
         <nav className="hidden items-center gap-8 text-sm text-hero-foreground/80 md:flex">
