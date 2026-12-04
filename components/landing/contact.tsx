@@ -6,7 +6,7 @@ import { profile } from "@/lib/cv"
 
 export function Contact() {
   return (
-    <section id="contact" className="px-4 py-16 sm:px-6 sm:pb-24">
+    <section id="contact" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:pb-24">
       <div className="mx-auto grid max-w-6xl items-stretch gap-8 rounded-[2rem] bg-muted/70 p-8 sm:p-12 lg:grid-cols-[1.15fr_0.85fr] lg:p-16">
         <div className="flex flex-col justify-center gap-6">
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">

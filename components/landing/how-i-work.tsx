@@ -7,7 +7,7 @@ const icons = [ClipboardListIcon, CodeXmlIcon, RocketIcon]
 
 export function HowIWork() {
   return (
-    <section id="how" className="px-4 py-16 sm:px-6 sm:py-24">
+    <section id="how" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-10">
         <h2 className="font-heading text-center text-3xl font-semibold tracking-tight sm:text-4xl">
           How I work

@@ -5,13 +5,11 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { profile } from "@/lib/cv"
 import { Wave } from "@/components/landing/wave"
-import { SiteHeader } from "@/components/landing/site-header"
 
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-hero text-hero-foreground">
-      <SiteHeader />
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-24 pb-8 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:pt-28 lg:pb-4">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-8 sm:px-6 lg:grid-cols-1 lg:pt-16 lg:pb-4">
         <div className="flex flex-col items-start gap-5">
           <Badge
             variant="outline"
@@ -47,7 +45,7 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <div className="relative mx-auto min-h-80 w-full max-w-lg">
+        <div className="relative mx-auto min-h-80 w-full max-w-lg lg:hidden">
           <div className="absolute top-6 left-0 z-10 hidden w-52 rounded-2xl bg-card p-3 shadow-xl ring-1 ring-foreground/10 sm:block">
             <div className="flex items-center gap-2 text-card-foreground">
               <FileTextIcon className="size-4 shrink-0 text-primary" />

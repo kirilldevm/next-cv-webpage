@@ -5,7 +5,7 @@ import { githubProjects, profile, projects } from "@/lib/cv"
 
 export function Projects() {
   return (
-    <section id="projects" className="mt-16 bg-hero px-4 py-16 text-hero-foreground sm:mt-24 sm:px-6 sm:py-24">
+    <section id="projects" className="mt-16 scroll-mt-20 bg-hero px-4 py-16 text-hero-foreground sm:mt-24 sm:px-6 sm:py-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-10">
         <div className="flex flex-col items-center gap-2 text-center">
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
@@ -17,7 +17,7 @@ export function Projects() {
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
-            <Card key={project.id} className="rounded-3xl">
+            <Card key={project.id} className="rounded-3xl transition-transform duration-300 hover:-translate-y-1">
               <CardHeader>
                 <Badge variant="secondary">{project.tag}</Badge>
                 <CardTitle className="text-lg">

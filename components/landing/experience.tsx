@@ -11,7 +11,7 @@ import { education, employment, experience, languages, skillGroups } from "@/lib
 
 export function Experience() {
   return (
-    <section id="experience" className="px-4 py-16 sm:px-6 sm:py-24">
+    <section id="experience" className="scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
         <div className="flex flex-col gap-8">
           <h2 className="font-heading text-3xl font-semibold tracking-tight">Employment history</h2>
@@ -80,7 +80,7 @@ export function Experience() {
             </Accordion>
           </div>
           <div className="flex flex-col gap-8">
-            <div className="flex flex-col gap-4">
+            <div id="skills" className="flex scroll-mt-20 flex-col gap-4">
               <h2 className="font-heading text-3xl font-semibold tracking-tight">Skills</h2>
               {skillGroups.map((group) => (
                 <div key={group.title} className="flex flex-col gap-2">
@@ -95,7 +95,7 @@ export function Experience() {
                 </div>
               ))}
             </div>
-            <div className="flex flex-col gap-3">
+            <div id="education" className="flex scroll-mt-20 flex-col gap-3">
               <h3 className="font-heading text-xl font-semibold">Education</h3>
               {education.map((item) => (
                 <div key={item.school} className="flex flex-col gap-1">
