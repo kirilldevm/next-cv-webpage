@@ -19,6 +19,24 @@ export const profile = {
 
 export const summary = `Results-driven Full-Stack Developer specializing in TypeScript, React/Next.js, and NestJS. I own features across frontend, backend, and cloud — real-time UIs, AI-assisted workflows, media/transcription pipelines, partner APIs, and MCP connectivity. GitHub bio: LLM integration and AI agents, plus JavaScript/TypeScript, AWS, Docker, OpenAI, and Anthropic. Recent commercial work includes automated meeting recaps, AI-powered essay feedback, and production REST APIs.`
 
+export const about = {
+  title: "About me",
+  lead: "I’m Kirill Makliuk — a full-stack developer from Rivne who likes products that still work after the demo.",
+  paragraphs: [
+    "I have about five years building TypeScript SaaS: React and Next.js on the client, Node.js and NestJS on the server, PostgreSQL in the middle, and AWS when files, jobs, or traffic actually need it. Day to day that means dashboards, auth, partner APIs, and the unglamorous glue — billing checks, retries, and recovery when a meeting bot or a transcription job fails.",
+    "The thread through my recent work is AI that stays inside the product. On GitHub I describe myself as LLM integration and AI agents; in production that looks like OpenAI, Anthropic Claude, and Google Gemini with structured outputs, fallbacks, and async jobs — meeting recaps on Notero.ai, essay coaching on GoodGoblin, company research on Synthro. I would rather ship a boring fallback than a clever prompt that dies in production.",
+    "I learn by building. I keep a public GitHub with dozens of full-stack experiments — Kafka ecommerce, Supabase consoles, serverless SES, GraphQL, Socket.IO load tests — so the next client problem is rarely the first time I have touched the stack. I work in English (B2) and Ukrainian, remotely from Ukraine, and I am open to full-time or contract product work.",
+  ],
+  facts: [
+    { label: "Experience", value: "5 years in IT" },
+    { label: "Based in", value: "Rivne, Ukraine" },
+    { label: "Work", value: "Remote · available" },
+    { label: "Education", value: "BCompSc, NUWEE college" },
+    { label: "English", value: "B2 · Upper-Intermediate" },
+    { label: "GitHub", value: "48 public repos" },
+  ],
+}
+
 export const process = [
   {
     step: "01",

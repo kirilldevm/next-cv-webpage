@@ -12,8 +12,8 @@ export default function Page() {
   return (
     <main>
       <Hero />
-      <HowIWork />
       <Intro />
+      <HowIWork />
       <Strengths />
       <MoreFeatures />
       <Projects />
