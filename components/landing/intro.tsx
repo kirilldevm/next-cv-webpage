@@ -1,4 +1,3 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { about, profile } from "@/lib/cv"
 
 function HighlightedText({ text }: { text: string }) {
@@ -31,39 +30,18 @@ export function Intro() {
               {about.subtitle}
             </span>
           </h1>
-          <div className="flex flex-col gap-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+          <div className="flex w-full flex-col gap-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             {about.paragraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 40)}>
                 <HighlightedText text={paragraph} />
               </p>
             ))}
           </div>
-          <ul className="flex flex-wrap gap-x-8 gap-y-2 pt-2 text-sm font-medium">
-            {about.facts.map((fact) => (
-              <li key={fact.value} className="text-hero">
-                {fact.value}
-              </li>
-            ))}
-          </ul>
         </div>
         <div
           id="intro"
-          className="grid scroll-mt-8 items-stretch gap-6 lg:grid-cols-[0.7fr_1.3fr]"
+          className="grid scroll-mt-8 items-stretch gap-6 lg:grid-cols-[1.15fr_0.85fr]"
         >
-          <Card className="rounded-3xl shadow-sm">
-            <CardHeader>
-              <CardTitle>Video introduction</CardTitle>
-            </CardHeader>
-            <CardContent className="flex flex-col gap-3">
-              <p className="text-sm text-muted-foreground">
-                A few minutes on who I am, how I work, and the kind of SaaS I ship — the same story
-                as this page, in my own voice.
-              </p>
-              <p className="text-sm text-muted-foreground">
-                {profile.name} · {profile.title}
-              </p>
-            </CardContent>
-          </Card>
           <div className="overflow-hidden rounded-3xl bg-hero shadow-lg ring-1 ring-foreground/10">
             <div className="aspect-video">
               <iframe
@@ -74,6 +52,19 @@ export function Intro() {
                 allowFullScreen
               />
             </div>
+          </div>
+          <div className="grid grid-cols-2 overflow-hidden rounded-3xl border">
+            {about.facts.map((fact, index) => (
+              <div
+                key={fact.label}
+                className={`flex flex-col justify-center gap-1 px-6 py-8 ${
+                  index % 2 === 0 ? "border-r" : ""
+                } ${index < 2 ? "border-b" : ""}`}
+              >
+                <p className="font-heading text-2xl font-semibold tracking-tight">{fact.value}</p>
+                <p className="text-sm text-muted-foreground">{fact.label}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

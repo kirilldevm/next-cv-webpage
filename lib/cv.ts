@@ -27,16 +27,17 @@ export const about = {
   title: "Full-Stack Developer",
   subtitle: "Frontend, Backend & Cloud Infrastructure.",
   paragraphs: [
-    "**Full-Stack Developer** with 5 years of commercial experience building TypeScript SaaS. I work across the lifecycle — React and Next.js interfaces, NestJS APIs, and production deploys that have to survive real traffic.",
-    "On the front-end I specialize in **JavaScript** and **TypeScript**, using **React** and **Next.js**. I build dashboards, multi-step workflows, and data-heavy tables with **Tailwind CSS**, **shadcn/ui**, **Material UI**, **TanStack Query**, and **Zustand**.",
-    "On the backend I ship **Node.js**, **NestJS**, and **Express** services with **PostgreSQL**, **MongoDB**, **Prisma**, **Redis**, and **Elasticsearch**. I integrate **Stripe**, **OAuth 2.0**, **JWT**, and real-time features with **WebSockets** and **Socket.IO**.",
-    "Recent product work is AI that stays in the app: **OpenAI**, **Anthropic Claude**, and **Google Gemini** with structured outputs and fallbacks. Cloud and DevOps: **AWS** (EC2, S3, Lambda, RDS, CloudFront), **Docker**, **Terraform**, and **CI/CD**.",
+    "**Full-Stack Developer** with 5 years of commercial experience building TypeScript SaaS. I own features across the lifecycle — from **React** and **Next.js** interfaces to **NestJS** APIs, auth, billing, and production deploys that have to survive real traffic, not just a demo.",
+    "On the front-end I specialize in **JavaScript** and **TypeScript**, using **React** and **Next.js**. Day to day that is dashboards, paginated tables, advanced filters, and multi-step workflows with **Tailwind CSS**, **shadcn/ui**, **Material UI**, **TanStack Query**, **Zustand**, and **React Hook Form**. I have also shipped 3D quoting UIs with **Three.js** when the product needed geometry, not another CRUD screen.",
+    "On the backend I design REST APIs and services in **Node.js**, **NestJS**, and **Express**, backed by **PostgreSQL**, **MongoDB**, **Prisma**, **Redis**, and **Elasticsearch**. I implement **OAuth 2.0**, **JWT**, and **RBAC**, integrate **Stripe** subscriptions, and add real-time layers with **WebSockets** and **Socket.IO** — meeting bots, fleet telemetry, and partner APIs included.",
+    "Recent product work is AI that stays inside the app. **OpenAI**, **Anthropic Claude**, and **Google Gemini** with structured outputs, provider fallbacks, and async jobs: meeting recaps on **Notero.ai**, essay coaching on **GoodGoblin**, company research on **Synthro**, plus fleet ops on **TrackMate** and 3D tile quoting on **Metric+**. Cloud and DevOps: **AWS** (EC2, S3, Lambda, RDS, CloudFront), **Docker**, **Terraform**, and **CI/CD**.",
+    "I work remotely in **English (B2)** and Ukrainian, full-time or contract. I would rather ship a boring fallback than a clever prompt that dies in production.",
   ],
   facts: [
-    { value: "5+ Years exp." },
-    { value: "Remote availability" },
-    { value: "SaaS & AI products" },
-    { value: "B2 English" },
+    { value: "5+", label: "Years exp." },
+    { value: "Remote", label: "Availability" },
+    { value: "SaaS", label: "Products" },
+    { value: "B2", label: "English" },
   ],
 }
 
