@@ -380,7 +380,6 @@ export const education = [
     school: "National University of Water and Environmental Engineering",
     degree: "Bachelor's degree",
     field: "Computer Science",
-    period: "2022 — 2026",
     detail: "Bachelor of Computer Science (BCompSc). Technical Professional College of NUWEE.",
   },
   {
@@ -388,7 +387,6 @@ export const education = [
     school: "IT STEP Computer Academy",
     degree: "IT STEP Computer Academy",
     field: "",
-    period: "2019 — 2021",
   },
 ]
 

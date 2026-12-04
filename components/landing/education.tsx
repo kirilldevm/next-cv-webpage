@@ -24,14 +24,11 @@ export function Education() {
                 aria-hidden
               />
               <div className="flex flex-col gap-2">
-                <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
-                  <div>
-                    <p className="font-heading text-lg font-semibold">{item.degree}</p>
-                    {item.school !== item.degree ? (
-                      <p className="text-sm font-medium text-hero">{item.school}</p>
-                    ) : null}
-                  </div>
-                  <p className="shrink-0 text-sm text-muted-foreground sm:pt-1">{item.period}</p>
+                <div>
+                  <p className="font-heading text-lg font-semibold">{item.degree}</p>
+                  {item.school !== item.degree ? (
+                    <p className="text-sm font-medium text-hero">{item.school}</p>
+                  ) : null}
                 </div>
                 {item.field ? (
                   <p className="text-sm text-muted-foreground">{item.field}</p>
