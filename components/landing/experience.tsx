@@ -11,7 +11,7 @@ import { education, experience, languages, skillGroups } from "@/lib/cv"
 
 export function Experience() {
   return (
-    <section className="px-4 py-16 sm:px-6 sm:py-24">
+    <section id="experience" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.2fr_0.8fr]">
         <div className="flex flex-col gap-6">
           <h2 className="font-heading text-3xl font-semibold tracking-tight">Experience</h2>
@@ -51,10 +51,15 @@ export function Experience() {
               </div>
             ))}
           </div>
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-3">
             <h3 className="font-heading text-xl font-semibold">Education</h3>
-            <p className="font-medium">{education.degree}</p>
-            <p className="text-sm text-muted-foreground">{education.school}</p>
+            {education.map((item) => (
+              <div key={item.school} className="flex flex-col gap-1">
+                <p className="font-medium">{item.degree}</p>
+                <p className="text-sm text-muted-foreground">{item.school}</p>
+                <p className="text-sm text-muted-foreground">{item.detail}</p>
+              </div>
+            ))}
           </div>
           <div className="flex flex-col gap-2">
             <h3 className="font-heading text-xl font-semibold">Languages</h3>

@@ -1,6 +1,7 @@
 import { Badge } from "@/components/ui/badge"
+import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import { projects } from "@/lib/cv"
+import { githubProjects, profile, projects } from "@/lib/cv"
 
 export function Projects() {
   return (
@@ -34,6 +35,48 @@ export function Projects() {
               </CardFooter>
             </Card>
           ))}
+        </div>
+        <div id="github" className="flex flex-col gap-6">
+          <div className="flex flex-col items-center gap-2 text-center">
+            <h3 className="font-heading text-2xl font-semibold tracking-tight">Open source on GitHub</h3>
+            <p className="max-w-xl text-sm text-hero-foreground/80">
+              48 public repos — AI agents, AWS serverless, Kafka, GraphQL, and realtime apps.
+            </p>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {githubProjects.map((project) => (
+              <Card key={project.id} className="rounded-3xl">
+                <CardHeader>
+                  <Badge variant="secondary">{project.tag}</Badge>
+                  <CardTitle className="text-lg">{project.name}</CardTitle>
+                  <CardDescription>kirilldevm</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">{project.summary}</p>
+                </CardContent>
+                <CardFooter className="border-0 bg-transparent">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="rounded-full"
+                    nativeButton={false}
+                    render={<a href={project.url} target="_blank" rel="noreferrer" />}
+                  >
+                    View repo
+                  </Button>
+                </CardFooter>
+              </Card>
+            ))}
+          </div>
+          <div className="flex justify-center">
+            <Button
+              className="rounded-full"
+              nativeButton={false}
+              render={<a href={profile.github} target="_blank" rel="noreferrer" />}
+            >
+              All repositories
+            </Button>
+          </div>
         </div>
       </div>
     </section>

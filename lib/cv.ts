@@ -14,10 +14,10 @@ export const profile = {
   photo: "/kirill.jpg",
   headline: "What if we know how to ship outstanding SaaS?",
   subheadline:
-    "Full-stack engineer with 5 years building TypeScript products — React, Next.js, Node.js, NestJS, and production AI workflows.",
+    "Full-stack engineer in Rivne — LLM integrations, AI agents, and TypeScript SaaS with React, Next.js, NestJS, AWS, and Docker.",
 }
 
-export const summary = `Full Stack Engineer with 5 years of experience building SaaS applications and web platforms with TypeScript, React, Next.js, Node.js, and NestJS. I design production AI workflows with OpenAI, Anthropic Claude, and Google Gemini — structured outputs, provider fallbacks, and asynchronous processing. Recent work includes automated meeting transcription and recaps, AI-powered essay feedback, and partner REST APIs.`
+export const summary = `Results-driven Full-Stack Developer specializing in TypeScript, React/Next.js, and NestJS. I own features across frontend, backend, and cloud — real-time UIs, AI-assisted workflows, media/transcription pipelines, partner APIs, and MCP connectivity. GitHub bio: LLM integration and AI agents, plus JavaScript/TypeScript, AWS, Docker, OpenAI, and Anthropic. Recent commercial work includes automated meeting recaps, AI-powered essay feedback, and production REST APIs.`
 
 export const process = [
   {
@@ -107,6 +107,7 @@ export const skillGroups = [
       "TanStack Query",
       "Zustand",
       "Redux Toolkit",
+      "Material UI",
     ],
   },
   {
@@ -115,10 +116,13 @@ export const skillGroups = [
       "Node.js",
       "NestJS",
       "Express",
+      "Fastify",
       "REST",
       "GraphQL",
       "WebSockets",
       "BullMQ",
+      "Kafka",
+      "RabbitMQ",
       "Prisma",
       "PostgreSQL",
     ],
@@ -130,10 +134,13 @@ export const skillGroups = [
       "Anthropic Claude",
       "Google Gemini",
       "AWS",
+      "Lambda",
+      "DynamoDB",
       "Docker",
       "Terraform",
       "GitHub Actions",
-      "Stripe",
+      "Firebase",
+      "Supabase",
       "MCP",
     ],
   },
@@ -207,17 +214,63 @@ export const projects = [
   },
 ]
 
+export const githubProjects = [
+  {
+    id: "helpdesk",
+    name: "AI helpdesk",
+    tag: "AI agents",
+    url: "https://github.com/kirilldevm/claude-fullstack-helpdes-app",
+    summary: "AI-powered ticket management for support teams — Claude-backed workflows on a TypeScript full-stack app.",
+  },
+  {
+    id: "kafka",
+    name: "Ecommerce + Kafka",
+    tag: "Microservices",
+    url: "https://github.com/kirilldevm/ecommerce-kafka-docker-es",
+    summary: "Event-driven e-commerce with microservices, Kafka, Docker Compose, and a React frontend.",
+  },
+  {
+    id: "toolrent",
+    name: "ToolRent console",
+    tag: "Supabase",
+    url: "https://github.com/kirilldevm/supabase-ts-vite-toolrent-app",
+    summary: "Operator console for rental inventory: Vite, React, Supabase CLI, auth, RBAC, and row-level security.",
+  },
+  {
+    id: "ses",
+    name: "AWS SES sender",
+    tag: "Serverless",
+    url: "https://github.com/kirilldevm/aws-ses-email-sender",
+    summary: "Lambda + API Gateway REST endpoint that sends mail through Amazon SES.",
+  },
+  {
+    id: "issues",
+    name: "Next.js issue tracker",
+    tag: "SaaS UI",
+    url: "https://github.com/kirilldevm/next-issue-tracker",
+    summary: "Issue tracker in Next.js and TypeScript for managing software work items.",
+  },
+  {
+    id: "socket",
+    name: "Socket.IO load test",
+    tag: "Realtime",
+    url: "https://github.com/kirilldevm/socketio-performance-load-test",
+    summary: "Performance harness for Socket.IO — React UI, Node server, and a Node client that simulates load.",
+  },
+]
+
 export const experience = [
   {
     id: "notero",
-    title: "Full-Stack Developer — Notero AI",
-    period: "SaaS · AI meeting platform",
+    title: "Full-Stack Developer — Notero.ai",
+    period: "AI-powered meeting platform",
     bullets: [
-      "Partner APIs with API-key auth, bot sessions, billing checks, and transcript access.",
-      "Recall + Soniox transcription pipelines with speaker segmentation and long-recording support.",
-      "Meeting-bot orchestration: org naming, duplicate prevention, recovery for recurring calendar events.",
-      "AWS media ingestion, CloudFront, Lambda, Terraform MCP servers, and GitHub Actions.",
-      "Chrome extension audio capture, live translation, next-intl marketing, and recap email HTML.",
+      "Partner integration API: API-key auth, bot session init, billing checks, transcript endpoints, and a UI for status and failures.",
+      "NestJS transcription via Recall and Soniox — speaker-aware splits, concurrent processing, per-participant streams for long recordings.",
+      "Bot dispatch: org-scoped naming, one-bot-per-meeting dedupe, and recovery for weekly recurring calendar events.",
+      "MCP servers with Terraform (EC2, security groups, CloudWatch, SNS), Docker Compose, and GitHub Actions.",
+      "AWS media path: S3, CloudFront, Lambda, IAM, SNS; Chrome extension mixes tab audio with the mic and live translation on Meet/Teams.",
+      "next-intl marketing including Ukrainian, CTA and SEO metadata, and Markdown-to-HTML meeting recap emails.",
     ],
   },
   {
@@ -254,10 +307,13 @@ export const experience = [
   },
 ]
 
-export const education = {
-  degree: "Bachelor of Computer Science (BCompSc)",
-  school: "Rivne Technical Professional College of NUWEE",
-}
+export const education = [
+  {
+    degree: "Bachelor of Computer Science (BCompSc)",
+    school: "Rivne Technical Professional College of NUWEE",
+    detail: "Computer science · Rivne, Ukraine",
+  },
+]
 
 export const languages = [
   { name: "English", level: "B2 · Upper-Intermediate" },
@@ -268,5 +324,6 @@ export const nav = [
   { href: "#about", label: "About" },
   { href: "#how", label: "How I work" },
   { href: "#projects", label: "Projects" },
+  { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
 ]
