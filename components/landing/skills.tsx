@@ -9,9 +9,9 @@ export function Skills() {
           <p className="text-sm font-medium tracking-wide text-hero">// skills</p>
           <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">Skills</h2>
         </div>
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-6 sm:gap-8">
           {skillGroups.map((group) => (
-            <div key={group.title} className="flex flex-wrap items-center gap-2">
+            <div key={group.title} className="flex flex-wrap items-center gap-x-2 gap-y-3">
               <p className="w-full text-sm font-medium sm:w-24 sm:shrink-0">{group.title}</p>
               {group.items.map((item) => (
                 <Badge
