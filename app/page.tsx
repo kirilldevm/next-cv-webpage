@@ -1,7 +1,6 @@
 import { Contact } from "@/components/landing/contact"
 import { Education } from "@/components/landing/education"
 import { Experience } from "@/components/landing/experience"
-import { Hero } from "@/components/landing/hero"
 import { Intro } from "@/components/landing/intro"
 import { Projects } from "@/components/landing/projects"
 import { Reveal } from "@/components/landing/reveal"
@@ -13,7 +12,6 @@ export default function Page() {
   return (
     <SiteShell>
       <main>
-        <Hero />
         <Reveal>
           <Intro />
         </Reveal>

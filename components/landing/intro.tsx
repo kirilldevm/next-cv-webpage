@@ -1,37 +1,48 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { about, profile } from "@/lib/cv"
 
+function HighlightedText({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g)
+  return (
+    <>
+      {parts.map((part, index) => {
+        if (part.startsWith("**") && part.endsWith("**")) {
+          return (
+            <strong key={`${part}-${index}`} className="font-semibold text-hero">
+              {part.slice(2, -2)}
+            </strong>
+          )
+        }
+        return <span key={`${part}-${index}`}>{part}</span>
+      })}
+    </>
+  )
+}
+
 export function Intro() {
   return (
     <section id="about" className="scroll-mt-20 px-4 py-10 sm:px-6 sm:py-14">
-      <div className="mx-auto flex max-w-6xl flex-col gap-8">
-        <div className="flex flex-col gap-8">
-          <div className="flex max-w-3xl flex-col gap-5">
-            <p className="text-sm font-medium tracking-wide text-hero">// about</p>
-            <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-              {about.title}
-            </h2>
-            <p className="text-lg font-medium">{about.lead}</p>
+      <div id="top" className="mx-auto flex max-w-6xl flex-col gap-10">
+        <div className="flex max-w-4xl flex-col gap-6">
+          <p className="text-sm font-medium tracking-wide text-hero">{about.kicker}</p>
+          <h1 className="font-heading text-4xl leading-tight font-semibold tracking-tight sm:text-5xl lg:text-6xl">
+            {about.title}
+            <span className="mt-2 block text-hero">{about.subtitle}</span>
+          </h1>
+          <div className="flex flex-col gap-4 text-base leading-relaxed text-foreground/80 sm:text-lg">
             {about.paragraphs.map((paragraph) => (
-              <p key={paragraph.slice(0, 32)} className="text-muted-foreground">
-                {paragraph}
+              <p key={paragraph.slice(0, 40)}>
+                <HighlightedText text={paragraph} />
               </p>
             ))}
           </div>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+          <ul className="flex flex-wrap gap-x-8 gap-y-2 pt-2 text-sm font-medium">
             {about.facts.map((fact) => (
-              <Card key={fact.label} size="sm" className="rounded-2xl">
-                <CardHeader>
-                  <CardTitle className="text-muted-foreground text-xs font-normal">
-                    {fact.label}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="font-medium">{fact.value}</p>
-                </CardContent>
-              </Card>
+              <li key={fact.value} className="text-hero">
+                {fact.value}
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
         <div
           id="intro"

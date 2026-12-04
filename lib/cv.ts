@@ -23,20 +23,20 @@ export const profile = {
 export const summary = `Results-driven Full-Stack Developer specializing in TypeScript, React/Next.js, and NestJS. I own features across frontend, backend, and cloud — real-time UIs, AI-assisted workflows, media/transcription pipelines, partner APIs, and MCP connectivity. GitHub bio: LLM integration and AI agents, plus JavaScript/TypeScript, AWS, Docker, OpenAI, and Anthropic. Recent commercial work includes automated meeting recaps, AI-powered essay feedback, and production REST APIs.`
 
 export const about = {
-  title: "About me",
-  lead: "I’m Kirill Makliuk — a full-stack developer who likes products that still work after the demo.",
+  kicker: "// about",
+  title: "Full-Stack Developer",
+  subtitle: "Frontend, Backend & Cloud Infrastructure.",
   paragraphs: [
-    "I have about five years building TypeScript SaaS: React and Next.js on the client, Node.js and NestJS on the server, PostgreSQL in the middle, and AWS when files, jobs, or traffic actually need it. Day to day that means dashboards, auth, partner APIs, and the unglamorous glue — billing checks, retries, and recovery when a meeting bot or a transcription job fails.",
-    "The thread through my recent work is AI that stays inside the product. On GitHub I describe myself as LLM integration and AI agents; in production that looks like OpenAI, Anthropic Claude, and Google Gemini with structured outputs, fallbacks, and async jobs — meeting recaps on Notero.ai, essay coaching on GoodGoblin, company research on Synthro. I would rather ship a boring fallback than a clever prompt that dies in production.",
-    "I learn by building. I keep a public GitHub with dozens of full-stack experiments — Kafka ecommerce, Supabase consoles, serverless SES, GraphQL, Socket.IO load tests — so the next client problem is rarely the first time I have touched the stack. I work in English (B2) and Ukrainian, remotely, and I am open to full-time or contract product work.",
+    "**Full-Stack Developer** with 5 years of commercial experience building TypeScript SaaS. I work across the lifecycle — React and Next.js interfaces, NestJS APIs, and production deploys that have to survive real traffic.",
+    "On the front-end I specialize in **JavaScript** and **TypeScript**, using **React** and **Next.js**. I build dashboards, multi-step workflows, and data-heavy tables with **Tailwind CSS**, **shadcn/ui**, **Material UI**, **TanStack Query**, and **Zustand**.",
+    "On the backend I ship **Node.js**, **NestJS**, and **Express** services with **PostgreSQL**, **MongoDB**, **Prisma**, **Redis**, and **Elasticsearch**. I integrate **Stripe**, **OAuth 2.0**, **JWT**, and real-time features with **WebSockets** and **Socket.IO**.",
+    "Recent product work is AI that stays in the app: **OpenAI**, **Anthropic Claude**, and **Google Gemini** with structured outputs and fallbacks. Cloud and DevOps: **AWS** (EC2, S3, Lambda, RDS, CloudFront), **Docker**, **Terraform**, and **CI/CD**.",
   ],
   facts: [
-    { label: "Experience", value: "5 years in IT" },
-    { label: "Engagement", value: "Full-time · contract" },
-    { label: "Work", value: "Remote · available" },
-    { label: "Education", value: "BCompSc · Computer Science" },
-    { label: "English", value: "B2 · Upper-Intermediate" },
-    { label: "Focus", value: "AI-native TypeScript SaaS" },
+    { value: "5+ Years exp." },
+    { value: "Remote availability" },
+    { value: "SaaS & AI products" },
+    { value: "B2 English" },
   ],
 }
 
@@ -151,6 +151,7 @@ export const projects = [
     name: "TrackMate",
     role: "Full-Stack Developer",
     tag: "Fleet SaaS",
+    url: "https://trackmate.pro.ampletech.io/",
     summary:
       "Fleet management and telematics for logistics: live GPS, telemetry dashboards, trip playback, alerts, and Elasticsearch search over operational data.",
     stack: [
@@ -345,6 +346,7 @@ export const experience = [
     id: "trackmate",
     title: "Full-Stack Developer — TrackMate",
     period: "SaaS · fleet & telematics",
+    url: "https://trackmate.pro.ampletech.io/",
     bullets: [
       "Live GPS and route visualization with Google Maps and Mapbox.",
       "Telemetry dashboards, trip playback, and operational reporting.",
