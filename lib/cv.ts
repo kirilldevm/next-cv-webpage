@@ -174,6 +174,7 @@ export const projects = [
     name: "Metric+",
     role: "Full-Stack Developer",
     tag: "3D production",
+    url: "https://metric-iota.vercel.app",
     summary:
       "Tile quoting platform with a Room Builder, Three.js visualizer, cut/mitre geometry, and DXF/PDF/XLSX export for manufacturing.",
     stack: [
@@ -358,6 +359,7 @@ export const experience = [
     id: "metric",
     title: "Full-Stack Developer — Metric+",
     period: "Production quoting · 3D",
+    url: "https://metric-iota.vercel.app",
     bullets: [
       "Room Builder for custom surfaces, doors, niches, and shower zones.",
       "Tile layout, L-cuts, mitre joints, and dihedral angle calculations.",
